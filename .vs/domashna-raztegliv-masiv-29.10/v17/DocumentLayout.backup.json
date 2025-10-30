@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73FCEB62-95DD-4F9E-B0AC-7FDC10478829}|domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10.csproj|C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\arraylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FCEB62-95DD-4F9E-B0AC-7FDC10478829}|domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10.csproj|solutionrelative:domashna-raztegliv-masiv-29.10\\arraylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73FCEB62-95DD-4F9E-B0AC-7FDC10478829}|domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10.csproj|c:\\users\\admin\\desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73FCEB62-95DD-4F9E-B0AC-7FDC10478829}|domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10.csproj|solutionrelative:domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArrayList.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\ArrayList.cs",
+              "RelativeDocumentMoniker": "domashna-raztegliv-masiv-29.10\\ArrayList.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\ArrayList.cs",
+              "RelativeToolTip": "domashna-raztegliv-masiv-29.10\\ArrayList.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAowHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:11:34.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "raztegliv-masiv.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs",
+              "RelativeDocumentMoniker": "domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\domashna-raztegliv-masiv-29.10\\domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs",
+              "RelativeToolTip": "domashna-raztegliv-masiv-29.10\\raztegliv-masiv.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwDcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:09:23.332Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
